@@ -1,0 +1,259 @@
+/* --- GENEL AYARLAR --- */
+body {
+    background-color: #f9f9f9; /* Hafif gri arka plan */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- NAVBAR ve HEADER --- */
+.upper-section {
+    background-color: rgb(119, 102, 102);
+    color: white;
+    padding: 10px 0;
+    font-size: 14px;
+}
+
+.custom-navbar {
+    background: linear-gradient(90deg, #3ebf27, #077b32, #2a851a, #3ebf27);
+    background-size: 300% 100%;
+    animation: navbarBackgroundMove 6s infinite linear;
+}
+
+@keyframes navbarBackgroundMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 200% 50%; }
+}
+
+/* --- AVUKAT KARTLARI --- */
+.member-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+    border: 1px solid #eee;
+}
+
+.member-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.img-wrapper {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #3ebf27;
+}
+
+.img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.member-card h2 {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.member-card .icons {
+    margin-top: 15px;
+}
+
+.member-card .icons img {
+    width: 30px;
+    margin: 0 5px;
+    transition: transform 0.3s;
+}
+
+.member-card .icons img:hover {
+    transform: scale(1.2);
+}
+
+/* --- MODAL (POPUP) --- */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-box {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.close-modal {
+    position: absolute;
+    top: 15px; right: 20px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #888;
+}
+
+.close-modal:hover {
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #3ebf27;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.submit-btn:hover {
+    background: #077b32;
+}
+
+/* --- FOOTER CSS --- */
+.footer {
+    background: linear-gradient(90deg, #3ebf27, #077b32, #2a851a, #3ebf27);
+    background-size: 300% 100%;
+    animation: footerBackgroundMove 6s infinite linear;
+    padding-top: 40px;
+    color: white;
+}
+
+@keyframes footerBackgroundMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 200% 50%; }
+}
+
+.footer-title {
+    color: white;
+    font-weight: bold;
+    border-bottom: 2px solid rgba(255,255,255,0.3);
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+.footer-links-container, .footer-contact-container, .footer-social-container {
+    text-align: left;
+}
+
+.footer-link-list {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-link-list li a {
+    color: #f1f1f1;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.footer-link-list li a:hover {
+    color: #ffaa00;
+}
+
+.contact-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    color: #f1f1f1;
+}
+
+.contact-row a {
+    color: #f1f1f1;
+    text-decoration: none;
+}
+
+.contact-icon {
+    color: #ffaa00;
+    margin-right: 10px;
+}
+
+.social-icons-grid {
+    display: flex;
+    gap: 15px;
+}
+
+.social-btn img {
+    width: 35px;
+    transition: transform 0.3s;
+}
+
+.social-btn img:hover {
+    transform: scale(1.2);
+}
+
+.copyright-section {
+    background-color: rgba(0, 0, 0, 0.2);
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+}
+
+.copyright-section p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* MOBİL İÇİN DÜZELTMELER */
+@media (max-width: 768px) {
+    .upper-section .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-links-container, 
+    .footer-contact-container, 
+    .footer-social-container {
+        text-align: center;
+        margin-bottom: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .social-icons-grid {
+        justify-content: center;
+    }
+}

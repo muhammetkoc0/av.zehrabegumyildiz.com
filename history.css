@@ -1,0 +1,185 @@
+/* =========================================
+   1. HERO BÖLÜMÜ (KAPAK)
+   ========================================= */
+.history-hero {
+    position: relative;
+    width: 100%;
+    height: 60vh; /* Ekranın %60'ı yükseklik */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #111;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.6; /* Resim karartma */
+    z-index: 1;
+    transition: transform 10s ease; /* Hafif zoom efekti için */
+}
+
+/* Sayfa yüklendiğinde resim hafifçe büyüsün isterseniz */
+.history-hero:hover .hero-bg {
+    transform: scale(1.05);
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.7));
+    z-index: 2;
+}
+
+/* =========================================
+   2. ZAMAN ÇİZELGESİ (TIMELINE)
+   ========================================= */
+.timeline-title {
+    color: #2c3e50;
+    font-family: 'Times New Roman', serif;
+    font-size: 2.5rem;
+    position: relative;
+    display: inline-block;
+}
+
+/* Başlığın altına yeşil çizgi */
+.timeline-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #3ebf27;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+.timeline {
+    position: relative;
+    padding: 20px 0;
+}
+
+/* Yıl Daireleri */
+.year-circle {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    border: 3px solid #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #555;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Yaylanma efekti */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    position: relative;
+    z-index: 10;
+}
+
+/* Hover (Üzerine Gelme) Durumu */
+.year-circle:hover {
+    border-color: #3ebf27;
+    color: #3ebf27;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Aktif (Seçili) Durum */
+.active-year {
+    background-color: #3ebf27;
+    border-color: #3ebf27;
+    color: #ffffff !important;
+    transform: scale(1.15);
+    box-shadow: 0 0 20px rgba(62, 191, 39, 0.5);
+}
+
+/* Dairelerin arasındaki bağlantı çizgisi (Mobilde gizlenebilir) */
+@media (min-width: 768px) {
+    .timeline::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 10%;
+        right: 10%;
+        height: 2px;
+        background-color: #e0e0e0;
+        z-index: 0;
+        transform: translateY(-50%);
+    }
+}
+
+/* =========================================
+   3. MILESTONE BOX (DETAY KUTUSU)
+   ========================================= */
+.milestone-box {
+    background-color: #f8f9fa;
+    border-left: 6px solid #3ebf27; /* Sol tarafta yeşil şerit */
+    border-radius: 8px;
+    max-width: 800px;
+    padding: 40px;
+    margin-top: 40px;
+    opacity: 1;
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.milestone-box h3 {
+    font-family: 'Segoe UI', sans-serif;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.milestone-box p {
+    color: #666;
+    line-height: 1.8;
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+/* =========================================
+   4. MOBİL UYUMLULUK
+   ========================================= */
+@media (max-width: 768px) {
+    .history-hero {
+        height: 40vh;
+    }
+
+    .display-3 {
+        font-size: 2rem;
+    }
+
+    .timeline-title {
+        font-size: 2rem;
+    }
+
+    .timeline {
+        gap: 15px !important;
+    }
+
+    .year-circle {
+        width: 80px;
+        height: 80px;
+        font-size: 1rem;
+        border-width: 2px;
+    }
+
+    /* Mobilde çizgiyi kaldır, daireler alt alta veya sıkışık dursun */
+    .timeline::before {
+        display: none; 
+    }
+
+    .milestone-box {
+        padding: 25px;
+        margin-top: 30px;
+    }
+}

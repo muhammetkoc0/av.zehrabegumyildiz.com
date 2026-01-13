@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avukatlarımız - Av. Zehra Begüm Yıldız</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="member.css">
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/9.0.0/firebase-app.js";
+        import { getDatabase } from "https://www.gstatic.com/firebasejs/9.0.0/firebase-database.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyAlW5UV_J4NYr70G-AIfhwhBIOQv4tmP-s",
+            authDomain: "law-project-bc3e2.firebaseapp.com",
+            databaseURL: "https://law-project-bc3e2-default-rtdb.firebaseio.com/",
+            projectId: "law-project-bc3e2",
+            storageBucket: "law-project-bc3e2.appspot.com",
+            messagingSenderId: "287038523030", 
+            appId: "1:287038523030:android:ee0a0efad52e6faa7aa4b7"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const db = getDatabase(app);
+    </script>
+</head>
+<body>
+
+    <div class="upper-section">
+        <div class="container d-flex justify-content-between align-items-center flex-wrap">
+            <div class="leftupper d-flex flex-column flex-md-row gap-2">
+                <span><i class="bi bi-telephone"></i> 0539 660 50 46</span>
+                <span class="d-none d-md-block">|</span>
+                <span><i class="bi bi-envelope"></i> av.zehrabegumyildiz@gmail.com</span>
+            </div>
+            <div class="rightupper mt-2 mt-md-0">
+                <a href="contactus.html" class="text-white text-decoration-none">Bize Ulaşın</a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://static.vecteezy.com/system/resources/previews/011/516/244/non_2x/law-balance-and-attorney-monogram-logo-design-law-firm-and-office-logo-design-free-vector.jpg" alt="Logo" height="60" style="border-radius: 8px;">
+            </a>
+            
+            <button class="navbar-toggler bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link text-white" href="index.html">Ana Sayfa</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="aboutus.html">Hakkımda</a></li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown">Çalışma Alanlarım</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="practicesub1.html">İcra ve İflas Hukuku</a></li>
+                            <li><a class="dropdown-item" href="practicessub2.html">İş Hukuku</a></li>
+                            <li><a class="dropdown-item" href="practicessub3.html">Fikri Mülkiyet</a></li>
+                            <li><a class="dropdown-item" href="practicessub4.html">Kira ve Gayrimenkul</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link text-white fw-bold" href="member.html">Avukatlarımız</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="history.html">Geçmişim</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="book.html">Blog</a></li>
+                    
+                    <li class="nav-item ms-lg-3">
+                        <a href="appointment.html" class="btn btn-warning fw-bold text-dark px-3" style="border-radius: 20px;">Randevu Al</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container text-center mt-5 mb-4">
+        <h1 class="page-title">Avukatlarımız</h1>
+        <p class="lead text-muted mx-auto" style="max-width: 800px;">
+            Hukuki süreçlerinizde deneyimli, dinamik ve çözüm odaklı ekibimizle yanınızdayız.
+        </p>
+    </div>
+
+    <div class="container mb-5">
+        <div class="row justify-content-center g-4">
+            
+            <div class="col-lg-3 col-md-6">
+                <div class="member-card">
+                    <div class="img-wrapper">
+                        <img src="png/avzehra.jpeg" alt="Av. Zehra Begüm Yıldız">
+                    </div>
+                    <h2>Av. Zehra Begüm Yıldız</h2>
+                    <p class="text-muted mb-1">Kurucu Avukat</p>
+                    <p class="small text-muted mb-3"><strong>Baro Sicil:</strong> 99691</p>
+                    
+                    <div class="icons">
+                        <a href="https://www.linkedin.com/in/zehra-beg%C3%BCm-y%C4%B1ld%C4%B1z-49a2592a6/" target="_blank">
+                            <img src="img/linkedin.png" alt="Linkedin">
+                        </a>
+                        
+                        <a href="contactus.html" title="İletişime Geç">
+                            <img src="img/3d-mail.png" alt="İletişim"> 
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="member-card">
+                    <div class="img-wrapper">
+                        <img src="https://via.placeholder.com/150" alt="Av. Asım Yıldız">
+                    </div>
+                    <h2>Av. Asım Yıldız</h2>
+                    <p class="text-muted mb-1">Kıdemli Avukat</p>
+                    <p class="small text-muted mb-3"><strong>Baro Sicil:</strong> -</p>
+                    
+                    <div class="icons">
+                        <a href="#" target="_blank"><img src="img/linkedin.png" alt="Linkedin"></a>
+                        <a href="contactus.html" title="İletişime Geç"><img src="img/3d-mail.png" alt="İletişim"></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="footer">
+        <footer>
+            <div class="container footer-container">
+                <div class="row g-4"> 
+                    <div class="col-md-3 d-flex justify-content-center justify-content-md-start mb-4">
+                        <a href="index.html">
+                            <img src="https://static.vecteezy.com/system/resources/previews/011/516/244/non_2x/law-balance-and-attorney-monogram-logo-design-law-firm-and-office-logo-design-free-vector.jpg" alt="Logo" class="img-fluid" style="max-width: 140px; border-radius: 10px;">
+                        </a>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <div class="footer-links-container">
+                            <h4 class="footer-title">Faydalı Linkler</h4>
+                            <ul class="footer-link-list">
+                                <li><a href="https://www.resmigazete.gov.tr/" target="_blank">Resmi Gazete</a></li>
+                                <li><a href="https://www.adalet.gov.tr/" target="_blank">T.C. Adalet Bakanlığı</a></li>
+                                <li><a href="https://www.istanbulbarosu.org.tr/" target="_blank">İstanbul Barosu</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <div class="footer-contact-container">
+                            <h4 class="footer-title">İletişim</h4>
+                            <div class="contact-row">
+                                <i class="bi bi-envelope-fill contact-icon"></i>
+                                <a href="mailto:av.zehrabegumyildiz@gmail.com">av.zehrabegumyildiz@gmail.com</a>
+                            </div>
+                            <div class="contact-row">
+                                <i class="bi bi-telephone-fill contact-icon"></i>
+                                <a href="tel:05396605046">0539 660 50 46</a>
+                            </div>
+                            <div class="contact-row">
+                                <i class="bi bi-geo-alt-fill contact-icon"></i>
+                                <span>Fatih / İSTANBUL</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <div class="footer-social-container">
+                            <h4 class="footer-title">Takip Edin</h4>
+                            <div class="social-icons-grid">
+                                <a href="https://www.linkedin.com/in/zehra-beg%C3%BCm-y%C4%B1ld%C4%B1z-49a2592a6/" target="_blank" class="social-btn linkedin"><img src="img/linkedin.png" alt="In"></a>
+                                <a href="#" class="social-btn instagram"><img src="img/instagram.png" alt="Ins"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div> 
+            </div> 
+            <div class="copyright-section">
+                <p>&copy; 2026 Tüm Haklar Saklıdır Av. Zehra Begüm YILDIZ</p>
+            </div>
+            <div class="backtotop">
+                 <button id="toTopBtn">Başa Dön</button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+    </body>
+</html>

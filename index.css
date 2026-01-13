@@ -1,0 +1,310 @@
+/* =========================================
+   1. GENEL AYARLAR (GLOBAL)
+   ========================================= */
+body {
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =========================================
+   2. ÜST BİLGİ ÇUBUĞU (UPPER SECTION)
+   ========================================= */
+.upper-section {
+    background-color: rgb(119, 102, 102);
+    color: white;
+    padding: 10px 0;
+    font-size: 14px;
+}
+
+.upper-section a {
+    color: white;
+    transition: color 0.3s;
+}
+
+.upper-section a:hover {
+    color: #ffaa00;
+}
+
+/* =========================================
+   3. NAVBAR (MENÜ)
+   ========================================= */
+.custom-navbar {
+    background: linear-gradient(90deg, #3ebf27, #077b32, #2a851a, #3ebf27);
+    background-size: 300% 100%;
+    animation: navbarBackgroundMove 6s infinite linear;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+@keyframes navbarBackgroundMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 200% 50%; }
+}
+
+.navbar-brand img {
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand img:hover {
+    transform: scale(1.05);
+}
+
+.nav-link {
+    font-size: 1.05rem;
+    margin: 0 5px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffaa00 !important;
+}
+
+.dropdown-menu {
+    background-color: #2a851a;
+    border: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.dropdown-item {
+    color: white;
+}
+
+.dropdown-item:hover {
+    background-color: #3ebf27;
+    color: white;
+}
+
+/* =========================================
+   4. SLIDER (CAROUSEL) - OKUNABİLİRLİK AYARLARI
+   ========================================= */
+.hero-img {
+    height: 80vh; /* Ekranın %80'ini kaplar */
+    object-fit: cover;
+    /* Fotoğrafı karartarak üzerindeki beyaz yazının okunmasını sağlar */
+    filter: brightness(0.5); 
+    transition: filter 0.3s ease;
+}
+
+.carousel-caption {
+    top: 50%;
+    transform: translateY(-50%);
+    bottom: auto;
+    /* Yazıların arkasına güçlü bir gölge ekler */
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+}
+
+.carousel-caption h1 {
+    font-weight: 800; /* Başlık kalınlığı artırıldı */
+    letter-spacing: 1px;
+}
+
+.carousel-caption p {
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+/* =========================================
+   5. FOOTER (ALT BİLGİ)
+   ========================================= */
+.footer {
+    background: linear-gradient(90deg, #3ebf27, #077b32, #2a851a, #3ebf27);
+    background-size: 300% 100%;
+    animation: footerBackgroundMove 6s infinite linear;
+    padding-top: 50px;
+    padding-bottom: 0;
+    color: white;
+    position: relative;
+    margin-top: 50px;
+}
+
+@keyframes footerBackgroundMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 200% 50%; }
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 30px;
+}
+
+.footer-title {
+    color: white;
+    font-weight: bold;
+    border-bottom: 2px solid rgba(255,255,255,0.3);
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+    display: inline-block;
+    font-size: 1.2rem;
+}
+
+/* Footer Linkleri */
+.footer-links-container, .footer-contact-container, .footer-social-container {
+    text-align: left;
+}
+
+.footer-link-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-link-list li {
+    margin-bottom: 10px;
+}
+
+.footer-link-list li a {
+    color: #f1f1f1;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.footer-link-list li a:before {
+    content: "\F285"; /* Bootstrap Icon Chevron Right */
+    font-family: "bootstrap-icons";
+    margin-right: 8px;
+    font-size: 0.8rem;
+}
+
+.footer-link-list li a:hover {
+    color: #ffaa00;
+    padding-left: 5px;
+}
+
+/* İletişim Satırları */
+.contact-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    color: #f1f1f1;
+}
+
+.contact-row a {
+    color: #f1f1f1;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.contact-row a:hover {
+    color: #ffaa00;
+}
+
+.contact-icon {
+    color: #ffaa00;
+    margin-right: 12px;
+    font-size: 1.1rem;
+}
+
+/* Sosyal Medya İkonları */
+.social-icons-grid {
+    display: flex;
+    gap: 15px;
+}
+
+.social-btn img {
+    width: 35px;
+    transition: transform 0.3s, filter 0.3s;
+    filter: drop-shadow(0 2px 3px rgba(0,0,0,0.2));
+}
+
+.social-btn img:hover {
+    transform: scale(1.2) rotate(5deg);
+    filter: brightness(1.2);
+}
+
+/* Copyright Alanı */
+.copyright-section {
+    background-color: rgba(0, 0, 0, 0.2);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+
+.copyright-section p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* =========================================
+   6. BAŞA DÖN BUTONU (BACK TO TOP)
+   ========================================= */
+.backtotop button {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #ffffff;
+    color: #077b32;
+    border: 2px solid #077b32;
+    cursor: pointer;
+    font-size: 20px;
+    transition: all 0.3s ease;
+    opacity: 1;
+    visibility: visible;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.backtotop button:hover {
+    background-color: #077b32;
+    color: white;
+    transform: translateY(-5px);
+}
+
+.backtotop button.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* =========================================
+   7. MOBİL UYUMLULUK (MEDIA QUERIES)
+   ========================================= */
+@media (max-width: 768px) {
+    .upper-section .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 5px;
+    }
+    
+    .footer-links-container, 
+    .footer-contact-container, 
+    .footer-social-container {
+        text-align: center;
+        margin-bottom: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .social-icons-grid {
+        justify-content: center;
+    }
+
+    .hero-img {
+        height: 60vh; /* Mobilde biraz daha kısa slayt */
+    }
+
+    .carousel-caption h1 {
+        font-size: 1.8rem; /* Mobilde başlık boyutu küçültüldü */
+    }
+    
+    .carousel-caption p {
+        font-size: 1rem;
+    }
+}
