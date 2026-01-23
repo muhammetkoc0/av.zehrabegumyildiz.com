@@ -1,20 +1,26 @@
+/* =========================================
+   ÇALIŞMA ALANLARI ANA SAYFA STİLİ
+   Dosya: practices.css
+   ========================================= */
+
 /* --- GENEL AYARLAR --- */
 body {
-    background-color: #f9f9f9;
+    background-color: #fcfcfc;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
     padding: 0;
 }
 
-/* --- HERO --- */
+/* --- HERO BÖLÜMÜ --- */
 .practices-hero {
     position: relative;
     width: 100%;
-    height: 60vh;
+    height: 50vh;
     display: flex;
     align-items: center;
     justify-content: center;
     background-color: #111;
+    margin-bottom: 60px;
 }
 
 .hero-bg {
@@ -24,163 +30,109 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    opacity: 0.6;
+    opacity: 0.5; /* Yazı okunurluğu için */
+    filter: sepia(0.2);
 }
 
-/* --- KART TASARIMLARI --- */
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(128, 0, 32, 0.4));
+}
+
+/* --- KART TASARIMLARI (Modern) --- */
 .practice-card {
-    background: linear-gradient(145deg, #2c3e50, #34495e);
-    color: white;
-    padding: 40px 25px;
+    background-color: #ffffff;
+    padding: 40px 30px;
     border-radius: 15px;
     text-align: center;
-    transition: all 0.3s ease;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
     height: 100%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-    border: 1px solid rgba(255,255,255,0.05);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border: 1px solid #f0f0f0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Kartın Altına İnce Bordo Çizgi */
+.practice-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background-color: #800020;
+    transition: width 0.4s ease;
+}
+
+.practice-card:hover::after {
+    width: 100%;
 }
 
 .practice-card:hover {
     transform: translateY(-10px);
-    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
-    background: linear-gradient(145deg, #2a851a, #3ebf27); /* Yeşil geçiş */
+    box-shadow: 0 20px 40px rgba(128, 0, 32, 0.15);
 }
 
+/* İkon Kutusu */
 .icon-wrapper {
-    background-color: rgba(255, 255, 255, 0.1);
-    width: 70px;
-    height: 70px;
+    background-color: #f8f1f3; /* Çok açık bordo tonu */
+    width: 80px;
+    height: 80px;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     margin-bottom: 25px;
-    font-size: 32px;
+    font-size: 2rem;
+    color: #800020; /* Bordo İkon */
     transition: all 0.3s;
 }
 
 .practice-card:hover .icon-wrapper {
-    background-color: white;
-    color: #2a851a;
-    transform: scale(1.1);
+    background-color: #800020;
+    color: white;
+    transform: rotate(360deg);
 }
 
 .practice-card h3 {
-    font-size: 1.4rem;
-    font-weight: bold;
+    font-size: 1.5rem;
+    font-weight: 700;
     margin-bottom: 15px;
+    color: #333;
 }
 
 .practice-card p {
-    font-size: 0.95rem;
+    font-size: 1rem;
     line-height: 1.6;
     margin-bottom: 25px;
-    color: #e0e0e0;
+    color: #666;
 }
 
+/* Kart Butonu */
 .practice-card .btn {
-    border-radius: 25px;
-    padding: 8px 25px;
-    font-weight: 500;
+    border-radius: 50px;
+    padding: 10px 30px;
+    font-weight: 600;
+    border: 2px solid #800020;
+    color: #800020;
+    background: transparent;
+    transition: all 0.3s;
 }
 
-/* --- FOOTER CSS (Ortak) --- */
-.footer {
-    background: linear-gradient(90deg, #3ebf27, #077b32, #2a851a, #3ebf27);
-    background-size: 300% 100%;
-    animation: footerBackgroundMove 6s infinite linear;
-    padding-top: 40px;
+.practice-card .btn:hover {
+    background-color: #800020;
     color: white;
 }
 
-@keyframes footerBackgroundMove {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 200% 50%; }
-}
-
-.footer-title {
-    color: white;
-    font-weight: bold;
-    border-bottom: 2px solid rgba(255,255,255,0.3);
-    padding-bottom: 5px;
-    margin-bottom: 15px;
-    display: inline-block;
-}
-
-.footer-links-container, .footer-contact-container, .footer-social-container {
-    text-align: left;
-}
-
-.footer-link-list {
-    list-style: none;
-    padding: 0;
-}
-
-.footer-link-list li a {
-    color: #f1f1f1;
-    text-decoration: none;
-    display: block;
-    margin-bottom: 8px;
-}
-
-.footer-link-list li a:hover {
-    color: #ffaa00;
-}
-
-.contact-row {
-    display: flex;
-    align-items: center;
-    margin-bottom: 10px;
-    color: #f1f1f1;
-}
-
-.contact-row a {
-    color: #f1f1f1;
-    text-decoration: none;
-}
-
-.contact-icon {
-    color: #ffaa00;
-    margin-right: 10px;
-}
-
-.social-icons-grid {
-    display: flex;
-    gap: 15px;
-}
-
-.social-btn img {
-    width: 35px;
-    transition: transform 0.3s;
-}
-
-.social-btn img:hover {
-    transform: scale(1.2);
-}
-
-/* Mobil Düzeltmeler */
+/* Mobil Ayarlar */
 @media (max-width: 768px) {
-    .upper-section .container {
-        flex-direction: column;
-        text-align: center;
-    }
-    
-    .footer-links-container, 
-    .footer-contact-container, 
-    .footer-social-container {
-        text-align: center;
-        margin-bottom: 30px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .social-icons-grid {
-        justify-content: center;
-    }
+    .practices-hero { height: 40vh; }
+    .display-3 { font-size: 2.2rem; }
 }

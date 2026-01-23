@@ -79,34 +79,41 @@
     <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
         <div class="container">
             <a class="navbar-brand" href="index.html">
-                <img src="https://static.vecteezy.com/system/resources/previews/011/516/244/non_2x/law-balance-and-attorney-monogram-logo-design-law-firm-and-office-logo-design-free-vector.jpg" alt="Logo" height="60" style="border-radius: 8px;">
+                <img src="https://static.vecteezy.com/system/resources/previews/011/516/244/non_2x/law-balance-and-attorney-monogram-logo-design-law-firm-and-office-logo-design-free-vector.jpg" alt="Logo" height="70" style="border-radius: 5px;">
             </a>
             
-            <button class="navbar-toggler bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
             <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
                 <ul class="navbar-nav align-items-center">
-                    <li class="nav-item"><a class="nav-link text-white" href="index.html">Ana Sayfa</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="aboutus.html">Hakkımda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html">Ana Sayfa</a></li>
+                    <li class="nav-item"><a class="nav-link active-page" href="aboutus.html" style="color: #800020 !important;">Hakkımda</a></li>
                     
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown">Çalışma Alanlarım</a>
+                        <a class="nav-link dropdown-toggle" href="practices.html" id="navbarDropdown">
+                            Çalışma Alanlarım
+                        </a>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="practicesub1.html">İcra ve İflas Hukuku</a></li>
                             <li><a class="dropdown-item" href="practicessub2.html">İş Hukuku</a></li>
-                            <li><a class="dropdown-item" href="practicessub3.html">Fikri Mülkiyet</a></li>
                             <li><a class="dropdown-item" href="practicessub4.html">Kira ve Gayrimenkul</a></li>
+                            <li><a class="dropdown-item" href="practicessub3.html">Fikri Mülkiyet</a></li>
+                            <li><hr class="dropdown-divider" style="border-top:1px solid rgba(255,255,255,0.2)"></li>
+                            <li><a class="dropdown-item" href="practices.html">Aile Hukuku</a></li>
+                            <li><a class="dropdown-item" href="practices.html">Ceza Hukuku</a></li>
+                            <li><a class="dropdown-item" href="practices.html">Ticaret Hukuku</a></li>
+                            <li><a class="dropdown-item" href="practices.html">Tüketici Hukuku</a></li>
                         </ul>
                     </li>
 
-                    <li class="nav-item"><a class="nav-link text-white" href="member.html">Avukatlarımız</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="history.html">Geçmişim</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="book.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="history.html">Geçmişim</a></li>
+                    <li class="nav-item"><a class="nav-link" href="book.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">İletişim</a></li>
                     
                     <li class="nav-item ms-lg-3">
-                        <a href="appointment.html" class="btn btn-warning fw-bold text-dark px-3" style="border-radius: 20px;">Randevu Al</a>
+                        <a href="appointment.html" class="btn btn-custom-modern px-4 py-2">Randevu Al</a>
                     </li>
                 </ul>
             </div>
@@ -118,12 +125,12 @@
             <div class="row justify-content-center">
                 <div class="col-lg-8">
                     <div class="form-card shadow-lg">
-                        <div class="text-center mb-4">
-                            <h2 class="form-title">Randevu Oluştur</h2>
-                            <p class="text-muted">Hukuki danışmanlık almak için aşağıdaki formu doldurunuz. En kısa sürede size dönüş yapacağız.</p>
+                        <div class="text-center mb-5">
+                            <h2 class="form-title">Online Randevu</h2>
+                            <p class="text-muted">Hukuki süreçleriniz için profesyonel destek almak adına formu doldurun.</p>
                         </div>
                         
-                        <form id="appointmentForm" class="row g-3">
+                        <form id="appointmentForm" class="row g-4">
                             <div class="col-md-6">
                                 <label class="form-label">Ad Soyad</label>
                                 <input type="text" class="form-control" id="name" placeholder="Adınız Soyadınız" required>
@@ -154,15 +161,13 @@
                                 </select>
                             </div>
                             <div class="col-md-6">
-                                <label class="form-label">Avukat Seçimi</label>
+                                <label class="form-label">Avukat</label>
                                 <select id="lawyer" class="form-select" required>
-                                    <option value="">Seçiniz</option>
-                                    <option value="Av. Zehra Begüm Yıldız">Av. Zehra Begüm Yıldız</option>
-                                    <option value="Av. Asım Yıldız">Av. Asım Yıldız</option>
+                                    <option value="Av. Zehra Begüm Yıldız" selected>Av. Zehra Begüm Yıldız</option>
                                 </select>
                             </div>
-                            <div class="col-12 mt-4">
-                                <button type="submit" class="btn btn-success w-100 btn-lg submit-btn">Randevuyu Onayla</button>
+                            <div class="col-12 mt-5">
+                                <button type="submit" class="btn submit-btn w-100">Randevu Talebi Oluştur</button>
                             </div>
                         </form>
                     </div>
@@ -177,12 +182,12 @@
                 <div class="row g-4"> 
                     <div class="col-md-3 d-flex justify-content-center justify-content-md-start mb-4">
                         <a href="index.html">
-                            <img src="https://static.vecteezy.com/system/resources/previews/011/516/244/non_2x/law-balance-and-attorney-monogram-logo-design-law-firm-and-office-logo-design-free-vector.jpg" alt="Logo" class="img-fluid" style="max-width: 140px; border-radius: 10px;">
+                            <img src="https://static.vecteezy.com/system/resources/previews/011/516/244/non_2x/law-balance-and-attorney-monogram-logo-design-law-firm-and-office-logo-design-free-vector.jpg" alt="Logo" class="img-fluid" style="max-width: 150px; border-radius: 10px; background:white; padding:5px;">
                         </a>
                     </div>
                     <div class="col-md-3 mb-4">
                         <div class="footer-links-container">
-                            <h4 class="footer-title">Faydalı Linkler</h4>
+                            <h4 class="footer-title">Hızlı Erişim</h4>
                             <ul class="footer-link-list">
                                 <li><a href="https://www.resmigazete.gov.tr/" target="_blank">Resmi Gazete</a></li>
                                 <li><a href="https://www.adalet.gov.tr/" target="_blank">T.C. Adalet Bakanlığı</a></li>
@@ -192,29 +197,27 @@
                     </div>
                     <div class="col-md-3 mb-4">
                         <div class="footer-contact-container">
-                            <h4 class="footer-title">İletişim</h4>
+                            <h4 class="footer-title">İletişim Bilgileri</h4>
                             <div class="contact-row">
-                                <i class="bi bi-envelope-fill contact-icon"></i>
+                                <div class="contact-icon"><i class="bi bi-envelope-fill"></i></div>
                                 <a href="mailto:av.zehrabegumyildiz@gmail.com">av.zehrabegumyildiz@gmail.com</a>
                             </div>
                             <div class="contact-row">
-                                <i class="bi bi-telephone-fill contact-icon"></i>
+                                <div class="contact-icon"><i class="bi bi-telephone-fill"></i></div>
                                 <a href="tel:05396605046">0539 660 50 46</a>
                             </div>
                             <div class="contact-row">
-                                <i class="bi bi-geo-alt-fill contact-icon"></i>
+                                <div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
                                 <span>Fatih / İSTANBUL</span>
                             </div>
                         </div>
                     </div>
                     <div class="col-md-3 mb-4">
                         <div class="footer-social-container">
-                            <h4 class="footer-title">Takip Edin</h4>
+                            <h4 class="footer-title">Sosyal Medya</h4>
                             <div class="social-icons-grid">
-                                <a href="#" class="social-btn instagram"><img src="img/instagram.png" alt="Ins"></a>
-                                <a href="https://www.linkedin.com/in/zehra-beg%C3%BCm-y%C4%B1ld%C4%B1z-49a2592a6/" target="_blank" class="social-btn linkedin">
-    <img src="img/linkedin.png" alt="In">
-</a>
+                                <a href="https://www.linkedin.com/in/zehra-beg%C3%BCm-y%C4%B1ld%C4%B1z-49a2592a6/" target="_blank" class="social-btn linkedin"><img src="img/linkedin.png" alt="LinkedIn"></a>
+                                <a href="#" class="social-btn instagram"><img src="img/instagram.png" alt="Instagram"></a>
                             </div>
                         </div>
                     </div>

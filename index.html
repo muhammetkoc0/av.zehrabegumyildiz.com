@@ -8,95 +8,97 @@
     
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Segoe+UI:wght@400;600&display=swap" rel="stylesheet">
+    
     <link rel="stylesheet" href="index.css">
 </head>
 
 <body>
 
-    <div class="upper-section">
-        <div class="container d-flex justify-content-between align-items-center flex-wrap">
-            <div class="leftupper d-flex flex-column flex-md-row gap-2">
-                <span><i class="bi bi-telephone"></i> 0539 660 50 46</span>
-                <span class="d-none d-md-block">|</span>
-                <span><i class="bi bi-envelope"></i> av.zehrabegumyildiz@gmail.com</span>
-            </div>
-            <div class="rightupper mt-2 mt-md-0">
-                <a href="contactus.html" class="text-white text-decoration-none">Bize Ulaşın</a>
-            </div>
-        </div>
-    </div>
-
     <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
         <div class="container">
             <a class="navbar-brand" href="index.html">
-                <img src="https://static.vecteezy.com/system/resources/previews/011/516/244/non_2x/law-balance-and-attorney-monogram-logo-design-law-firm-and-office-logo-design-free-vector.jpg" alt="Logo" height="60" style="border-radius: 8px;">
+                <img src="https://static.vecteezy.com/system/resources/previews/011/516/244/non_2x/law-balance-and-attorney-monogram-logo-design-law-firm-and-office-logo-design-free-vector.jpg" alt="Av. Zehra Begüm Yıldız" height="65" style="border-radius: 5px;">
             </a>
             
-            <button class="navbar-toggler bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
             <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
                 <ul class="navbar-nav align-items-center">
-                    <li class="nav-item"><a class="nav-link text-white fw-bold" href="index.html">Ana Sayfa</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="aboutus.html">Hakkımda</a></li>
+                    <li class="nav-item"><a class="nav-link active-page" href="index.html" style="color:#800020 !important;">Ana Sayfa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="aboutus.html">Hakkımda</a></li>
                     
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown">Çalışma Alanlarım</a>
-                        <ul class="dropdown-menu">
+                        <a class="nav-link dropdown-toggle" href="practices.html" id="navbarDropdown">
+                            Çalışma Alanlarım
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
                             <li><a class="dropdown-item" href="practicesub1.html">İcra ve İflas Hukuku</a></li>
                             <li><a class="dropdown-item" href="practicessub2.html">İş Hukuku</a></li>
-                            <li><a class="dropdown-item" href="practicessub3.html">Fikri Mülkiyet</a></li>
                             <li><a class="dropdown-item" href="practicessub4.html">Kira ve Gayrimenkul</a></li>
+                            <li><a class="dropdown-item" href="practicessub3.html">Fikri Mülkiyet</a></li>
+                            <li><hr class="dropdown-divider" style="border-top:1px solid rgba(255,255,255,0.2)"></li>
+                            <li><a class="dropdown-item" href="practices.html">Aile Hukuku</a></li>
+                            <li><a class="dropdown-item" href="practices.html">Ceza Hukuku</a></li>
+                            <li><a class="dropdown-item" href="practices.html">Ticaret Hukuku</a></li>
+                            <li><a class="dropdown-item" href="practices.html">Tüketici Hukuku</a></li>
                         </ul>
                     </li>
 
-                    <li class="nav-item"><a class="nav-link text-white" href="member.html">Avukatlarımız</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="history.html">Geçmişim</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="book.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="history.html">Geçmişim</a></li>
+                    <li class="nav-item"><a class="nav-link" href="book.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">İletişim</a></li>
                     
                     <li class="nav-item ms-lg-3">
-                        <a href="appointment.html" class="btn btn-warning fw-bold text-dark px-3" style="border-radius: 20px;">Randevu Al</a>
+                        <a href="appointment.html" class="btn btn-custom-bordo px-4 py-2">Randevu Al</a>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <div id="homeCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+    <div id="homeCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="6000">
         <div class="carousel-inner">
+            
             <div class="carousel-item active">
-                <img src="https://images.unsplash.com/photo-1628270680011-41792b21de87?q=80&w=2071&auto=format&fit=crop" class="d-block w-100 hero-img" alt="Hukuk Bürosu">
-                <div class="carousel-caption d-flex flex-column justify-content-center h-100">
-                    <h1 class="display-3 fw-bold">Hoş Geldiniz</h1>
-                    <p class="lead mb-4">İcra, İş, Kira ve Gayrimenkul Hukuku konularında uzman hizmetler.</p>
-                    <div>
-                        <a href="appointment.html" class="btn btn-success btn-lg px-5 py-3 fw-bold shadow">Randevu Oluştur</a>
+                <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?q=80&w=2070&auto=format&fit=crop" class="d-block w-100 hero-img" alt="Hukuk ve Adalet">
+                <div class="carousel-caption">
+                    <h1 class="display-3">Adalet ve Güven</h1>
+                    <p class="lead">Hukuki süreçlerinizde deneyimimiz ve şeffaf çalışma prensibimizle yanınızdayız. Haklarınızı en iyi şekilde korumak için buradayız.</p>
+                    <div class="d-flex justify-content-center gap-3 flex-wrap">
+                        <a href="appointment.html" class="btn btn-slider btn-slider-primary">Randevu Al</a>
+                        <a href="aboutus.html" class="btn btn-slider btn-slider-outline">Hakkımda</a>
                     </div>
                 </div>
             </div>
+
             <div class="carousel-item">
-                <img src="https://images.unsplash.com/photo-1508873699372-7aeab60b44ab?q=80&w=2070&auto=format&fit=crop" class="d-block w-100 hero-img" alt="Adalet">
-                <div class="carousel-caption d-flex flex-column justify-content-center h-100">
-                    <h1 class="display-3 fw-bold">Stratejik Çözümler</h1>
-                    <p class="lead mb-4">Benzersiz ihtiyaçlarınıza uygun, net ve stratejik hukuki tavsiyeler.</p>
-                    <div>
-                        <a href="appointment.html" class="btn btn-success btn-lg px-5 py-3 fw-bold shadow">Randevu Oluştur</a>
+                <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=2069&auto=format&fit=crop" class="d-block w-100 hero-img" alt="Kurumsal Hukuk">
+                <div class="carousel-caption">
+                    <h1 class="display-3">Stratejik Çözümler</h1>
+                    <p class="lead">İcra, İflas ve İş Hukuku alanlarında bireysel ve kurumsal müvekkillerimize özel stratejik hukuki danışmanlık.</p>
+                    <div class="d-flex justify-content-center gap-3 flex-wrap">
+                        <a href="practices.html" class="btn btn-slider btn-slider-primary">Uzmanlık Alanları</a>
+                        <a href="contact.html" class="btn btn-slider btn-slider-outline">İletişime Geç</a>
                     </div>
                 </div>
             </div>
+
             <div class="carousel-item">
-                <img src="https://images.unsplash.com/photo-1513530534585-c7b1394c6d51?q=80&w=2071&auto=format&fit=crop" class="d-block w-100 hero-img" alt="Avukatlar">
-                <div class="carousel-caption d-flex flex-column justify-content-center h-100">
-                    <h1 class="display-3 fw-bold">Güçlü Savunma</h1>
-                    <p class="lead mb-4">Karmaşık anlaşmazlıklarda pratik çözümler ve güçlü temsil.</p>
-                    <div>
-                        <a href="appointment.html" class="btn btn-success btn-lg px-5 py-3 fw-bold shadow">Randevu Oluştur</a>
+                <img src="https://images.unsplash.com/photo-1560518883-ce09059ee972?q=80&w=2072&auto=format&fit=crop" class="d-block w-100 hero-img" alt="Gayrimenkul Hukuku">
+                <div class="carousel-caption">
+                    <h1 class="display-3">Mülkiyet Haklarınız</h1>
+                    <p class="lead">Kira ve Gayrimenkul Hukuku uyuşmazlıklarında tahliye, tespit ve tapu süreçlerinde profesyonel destek.</p>
+                    <div class="d-flex justify-content-center gap-3 flex-wrap">
+                        <a href="practicessub4.html" class="btn btn-slider btn-slider-primary">Detaylı Bilgi</a>
                     </div>
                 </div>
             </div>
+
         </div>
+        
         <button class="carousel-control-prev" type="button" data-bs-target="#homeCarousel" data-bs-slide="prev">
             <span class="carousel-control-prev-icon" aria-hidden="true"></span>
             <span class="visually-hidden">Önceki</span>
@@ -107,18 +109,122 @@
         </button>
     </div>
 
+    <section class="welcome-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 welcome-text">
+                    <h2>Hukukta Modern ve Güvenilir Çözüm Ortağınız</h2>
+                    <p>
+                        Hukuki süreçlerin karmaşıklığı içerisinde kaybolmamanız için yanınızdayız. 
+                        Av. Zehra Begüm Yıldız Hukuk Bürosu olarak, müvekkillerimizle karşılıklı güvene dayalı, 
+                        şeffaf ve sürdürülebilir ilişkiler kurmayı hedefliyoruz.
+                    </p>
+                    <p>
+                        İcra ve İflas, İş, Kira ve Gayrimenkul Hukuku başta olmak üzere; değişen yasal düzenlemeleri 
+                        yakından takip ediyor, her davaya özgü stratejik çözümler geliştiriyoruz.
+                    </p>
+                    <a href="aboutus.html" class="btn btn-outline-dark rounded-pill px-4 mt-3">Hakkımda Daha Fazla <i class="bi bi-arrow-right"></i></a>
+                </div>
+                <div class="col-lg-6 welcome-img text-center">
+                    <img src="png/av2.jpeg" alt="Av. Zehra Begüm Yıldız" class="img-fluid w-75 shadow-lg rounded">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-highlight">
+        <div class="container">
+            <div class="section-header">
+                <h2>Uzmanlık Alanlarımız</h2>
+                <div class="divider"></div>
+                <p class="text-muted">Size en çok destek olduğumuz hukuki alanlar.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="home-service-card">
+                        <i class="bi bi-cash-stack"></i>
+                        <h4>İcra ve İflas Hukuku</h4>
+                        <p>Alacaklarınızın hızlı ve etkili bir şekilde tahsil edilmesi için kapsamlı icra takibi ve danışmanlık hizmeti.</p>
+                        <a href="practicesub1.html" class="link-arrow">Detayları İncele <i class="bi bi-chevron-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="home-service-card">
+                        <i class="bi bi-briefcase"></i>
+                        <h4>İş Hukuku</h4>
+                        <p>İşe iade, kıdem tazminatı ve işçi-işveren uyuşmazlıklarında hak kaybı yaşamamanız için profesyonel destek.</p>
+                        <a href="practicessub2.html" class="link-arrow">Detayları İncele <i class="bi bi-chevron-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="home-service-card">
+                        <i class="bi bi-house-door"></i>
+                        <h4>Kira ve Gayrimenkul</h4>
+                        <p>Tahliye davaları, kira tespiti ve gayrimenkul sözleşmeleri süreçlerinde yanınızdayız.</p>
+                        <a href="practicessub4.html" class="link-arrow">Detayları İncele <i class="bi bi-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="practices.html" class="btn btn-custom-bordo">Tüm Çalışma Alanları</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-4">
+                    <div class="feature-box">
+                        <div class="feature-icon-circle"><i class="bi bi-shield-check"></i></div>
+                        <h4>Güven ve Şeffaflık</h4>
+                        <p>Sürecin her aşamasında müvekkillerimizi bilgilendiriyor, dürüst ve şeffaf bir iletişim kuruyoruz.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-box">
+                        <div class="feature-icon-circle"><i class="bi bi-lightning-charge"></i></div>
+                        <h4>Hızlı ve Etkili Sonuç</h4>
+                        <p>Hukuki sorunlarınıza en kısa sürede, en etkili çözümü bulmak için dinamik bir şekilde çalışıyoruz.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-box">
+                        <div class="feature-icon-circle"><i class="bi bi-chat-dots"></i></div>
+                        <h4>Ulaşılabilirlik</h4>
+                        <p>Müvekkillerimizin sorularına yanıt verebilmek için her zaman ulaşılabilir olmayı prensip ediniyoruz.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="cta-overlay"></div>
+        <div class="container cta-content">
+            <h2>Hukuki Desteğe mi İhtiyacınız Var?</h2>
+            <p class="lead my-4 text-secondary">Zaman kaybetmeden profesyonel destek alarak haklarınızı koruyun.</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="contact.html" class="btn btn-custom-bordo btn-lg">İletişime Geçin</a>
+                <a href="appointment.html" class="btn btn-outline-dark btn-lg">Randevu Al</a>
+            </div>
+        </div>
+    </section>
+
     <div class="footer">
         <footer>
             <div class="container footer-container">
                 <div class="row g-4"> 
                     <div class="col-md-3 d-flex justify-content-center justify-content-md-start mb-4">
                         <a href="index.html">
-                            <img src="https://static.vecteezy.com/system/resources/previews/011/516/244/non_2x/law-balance-and-attorney-monogram-logo-design-law-firm-and-office-logo-design-free-vector.jpg" alt="Logo" class="img-fluid" style="max-width: 140px; border-radius: 10px;">
+                            <img src="https://static.vecteezy.com/system/resources/previews/011/516/244/non_2x/law-balance-and-attorney-monogram-logo-design-law-firm-and-office-logo-design-free-vector.jpg" alt="Logo" class="img-fluid" style="max-width: 150px; border-radius: 10px; background:white; padding:5px;">
                         </a>
                     </div>
                     <div class="col-md-3 mb-4">
                         <div class="footer-links-container">
-                            <h4 class="footer-title">Faydalı Linkler</h4>
+                            <h4 class="footer-title">Hızlı Erişim</h4>
                             <ul class="footer-link-list">
                                 <li><a href="https://www.resmigazete.gov.tr/" target="_blank">Resmi Gazete</a></li>
                                 <li><a href="https://www.adalet.gov.tr/" target="_blank">T.C. Adalet Bakanlığı</a></li>
@@ -128,39 +234,41 @@
                     </div>
                     <div class="col-md-3 mb-4">
                         <div class="footer-contact-container">
-                            <h4 class="footer-title">İletişim</h4>
+                            <h4 class="footer-title">İletişim Bilgileri</h4>
                             <div class="contact-row">
-                                <i class="bi bi-envelope-fill contact-icon"></i>
+                                <div class="contact-icon"><i class="bi bi-envelope-fill"></i></div>
                                 <a href="mailto:av.zehrabegumyildiz@gmail.com">av.zehrabegumyildiz@gmail.com</a>
                             </div>
                             <div class="contact-row">
-                                <i class="bi bi-telephone-fill contact-icon"></i>
+                                <div class="contact-icon"><i class="bi bi-telephone-fill"></i></div>
                                 <a href="tel:05396605046">0539 660 50 46</a>
                             </div>
                             <div class="contact-row">
-                                <i class="bi bi-geo-alt-fill contact-icon"></i>
+                                <div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
                                 <span>Fatih / İSTANBUL</span>
                             </div>
                         </div>
                     </div>
                     <div class="col-md-3 mb-4">
                         <div class="footer-social-container">
-                            <h4 class="footer-title">Takip Edin</h4>
+                            <h4 class="footer-title">Sosyal Medya</h4>
                             <div class="social-icons-grid">
-                                <a href="#" class="social-btn instagram"><img src="img/instagram.png" alt="Ins"></a>
-                               <a href="https://www.linkedin.com/in/zehra-beg%C3%BCm-y%C4%B1ld%C4%B1z-49a2592a6/" target="_blank" class="social-btn linkedin">
-    <img src="img/linkedin.png" alt="In">
-</a>
+                                <a href="https://www.linkedin.com/in/zehra-beg%C3%BCm-y%C4%B1ld%C4%B1z-49a2592a6/" target="_blank" class="social-btn linkedin">
+                                    <img src="img/linkedin.png" alt="LinkedIn">
+                                </a>
+                                <a href="#" class="social-btn instagram">
+                                    <img src="img/instagram.png" alt="Instagram">
+                                </a>
                             </div>
                         </div>
                     </div>
                 </div> 
             </div> 
             <div class="copyright-section">
-                <p>&copy; 2026 Tüm Haklar Saklıdır Av. Zehra Begüm YILDIZ</p>
+                <p>&copy; 2026 Av. Zehra Begüm YILDIZ - Tüm Haklar Saklıdır.</p>
             </div>
             <div class="backtotop">
-                 <button id="toTopBtn">Başa Dön</button>
+                 <button id="toTopBtn"><i class="bi bi-arrow-up"></i></button>
             </div>
         </footer>
     </div>

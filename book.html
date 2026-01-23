@@ -13,56 +13,74 @@
 </head>
 <body>
 
-    <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+  <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
         <div class="container">
             <a class="navbar-brand" href="index.html">
-                <img src="https://static.vecteezy.com/system/resources/previews/011/516/244/non_2x/law-balance-and-attorney-monogram-logo-design-law-firm-and-office-logo-design-free-vector.jpg" alt="Logo" height="60" style="border-radius: 8px;">
+                <img src="https://static.vecteezy.com/system/resources/previews/011/516/244/non_2x/law-balance-and-attorney-monogram-logo-design-law-firm-and-office-logo-design-free-vector.jpg" alt="Logo" height="70" style="border-radius: 5px;">
             </a>
-            <button class="navbar-toggler bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
+
             <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
                 <ul class="navbar-nav align-items-center">
-                    <li class="nav-item"><a class="nav-link text-white" href="index.html">Ana Sayfa</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="aboutus.html">Hakkımda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html">Ana Sayfa</a></li>
+                    <li class="nav-item"><a class="nav-link active-page" href="aboutus.html" style="color: #800020 !important;">Hakkımda</a></li>
+                    
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown">Çalışma Alanlarım</a>
+                        <a class="nav-link dropdown-toggle" href="practices.html" id="navbarDropdown">
+                            Çalışma Alanlarım
+                        </a>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="practicesub1.html">İcra ve İflas Hukuku</a></li>
                             <li><a class="dropdown-item" href="practicessub2.html">İş Hukuku</a></li>
-                            <li><a class="dropdown-item" href="practicessub3.html">Fikri Mülkiyet</a></li>
                             <li><a class="dropdown-item" href="practicessub4.html">Kira ve Gayrimenkul</a></li>
+                            <li><a class="dropdown-item" href="practicessub3.html">Fikri Mülkiyet</a></li>
+                            <li><hr class="dropdown-divider" style="border-top:1px solid rgba(255,255,255,0.2)"></li>
+                            <li><a class="dropdown-item" href="practices.html">Aile Hukuku</a></li>
+                            <li><a class="dropdown-item" href="practices.html">Ceza Hukuku</a></li>
+                            <li><a class="dropdown-item" href="practices.html">Ticaret Hukuku</a></li>
+                            <li><a class="dropdown-item" href="practices.html">Tüketici Hukuku</a></li>
                         </ul>
                     </li>
-                    <li class="nav-item"><a class="nav-link text-white" href="member.html">Avukatlarımız</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="history.html">Geçmişim</a></li>
-                    <li class="nav-item"><a class="nav-link text-white fw-bold" href="book.html">Blog</a></li>
+
+                    <li class="nav-item"><a class="nav-link" href="history.html">Geçmişim</a></li>
+                    <li class="nav-item"><a class="nav-link" href="book.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">İletişim</a></li>
+                    
+                    <li class="nav-item ms-lg-3">
+                        <a href="appointment.html" class="btn btn-custom-modern px-4 py-2">Randevu Al</a>
+                    </li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <div class="container mt-5 mb-4 text-center">
-        <h1 class="page-title">Hukuki Makaleler</h1>
-        <p class="text-muted">İcra, İş ve Kira Hukuku başta olmak üzere güncel hukuki değerlendirmelerimiz.</p>
-    </div>
+    <header class="page-header-blog text-center">
+        <div class="container">
+            <h1 class="page-title">Hukuki Makaleler</h1>
+            <p class="text-muted lead">Güncel yargı kararları ve hukuki değerlendirmeler.</p>
+        </div>
+    </header>
 
     <div class="container mb-5">
         <div class="row g-4 justify-content-center">
             
             <div class="col-lg-4 col-md-6">
-                <div class="card h-100 shadow-sm border-0">
+                <div class="card h-100">
                     <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=2070&auto=format&fit=crop" class="card-img-top" alt="İcra Hukuku">
                     <div class="card-body d-flex flex-column">
-                        <p class="card-category text-danger fw-bold mb-2">İcra ve İflas Hukuku</p>
+                        <p class="card-category mb-2">İcra ve İflas Hukuku</p>
                         <h5 class="card-title">
-                            <a href="blog-post-1.html" class="stretched-link text-decoration-none text-dark fw-bold">
+                            <a href="blog-post-1.html" class="stretched-link text-decoration-none">
                                 İlamsız İcra Takiplerinde Ödeme Emrine İtiraz ve Süreç Yönetimi
                             </a>
                         </h5>
-                        <p class="card-text text-muted small">Borçluya gönderilen ödeme emrine itiraz süreleri, itirazın iptali davaları ve haciz süreçlerinin yönetimi.</p>
+                        <p class="card-text text-muted small mt-2">Ödeme emrine itiraz süreleri ve itirazın iptali davalarında dikkat edilmesi gerekenler.</p>
+                        
                         <div class="mt-auto pt-3 border-top d-flex align-items-center">
-                            <img src="png/avzehra.jpeg" width="40" height="40" class="rounded-circle me-2">
+                            <img src="png/av2.jpeg" alt="Av. Zehra Begüm Yıldız" class="rounded-circle me-2" style="width: 40px; height: 40px; object-fit: cover;">
                             <small class="text-muted">Av. Zehra Begüm Yıldız • 15.01.2026</small>
                         </div>
                     </div>
@@ -70,18 +88,19 @@
             </div>
 
             <div class="col-lg-4 col-md-6">
-                <div class="card h-100 shadow-sm border-0">
-                    <img src="https://images.unsplash.com/photo-1560518883-ce09059ee972?q=80&w=2072&auto=format&fit=crop" class="card-img-top" alt="Kira Hukuku">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?q=80&w=2000&auto=format&fit=crop" class="card-img-top" alt="Kira Hukuku">
                     <div class="card-body d-flex flex-column">
-                        <p class="card-category text-primary fw-bold mb-2">Kira Hukuku</p>
+                        <p class="card-category mb-2">Kira Hukuku</p>
                         <h5 class="card-title">
-                            <a href="blog-post-2.html" class="stretched-link text-decoration-none text-dark fw-bold">
+                            <a href="blog-post-2.html" class="stretched-link text-decoration-none">
                                 Kiracı Tahliye Davalarında "İhtiyaç" Sebebi ve İspat Yükü
                             </a>
                         </h5>
-                        <p class="card-text text-muted small">Sulh Hukuk Mahkemeleri nezdinde ihtiyaç nedeniyle tahliye davalarında samimiyet kriteri ve dava şartları.</p>
+                        <p class="card-text text-muted small mt-2">İhtiyaç nedeniyle tahliye davalarında samimiyet kriteri ve Sulh Hukuk süreci.</p>
+                        
                         <div class="mt-auto pt-3 border-top d-flex align-items-center">
-                            <img src="png/avzehra.jpeg" width="40" height="40" class="rounded-circle me-2">
+                            <img src="png/av2.jpeg" alt="Av. Zehra Begüm Yıldız" class="rounded-circle me-2" style="width: 40px; height: 40px; object-fit: cover;">
                             <small class="text-muted">Av. Zehra Begüm Yıldız • 10.01.2026</small>
                         </div>
                     </div>
@@ -89,18 +108,19 @@
             </div>
 
             <div class="col-lg-4 col-md-6">
-                <div class="card h-100 shadow-sm border-0">
+                <div class="card h-100">
                     <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=2069&auto=format&fit=crop" class="card-img-top" alt="İş Hukuku">
                     <div class="card-body d-flex flex-column">
-                        <p class="card-category text-success fw-bold mb-2">İş Hukuku</p>
+                        <p class="card-category mb-2">İş Hukuku</p>
                         <h5 class="card-title">
-                            <a href="blog-post-3.html" class="stretched-link text-decoration-none text-dark fw-bold">
+                            <a href="blog-post-3.html" class="stretched-link text-decoration-none">
                                 Kıdem Tazminatı Alma Şartları ve Hesaplama Yöntemleri
                             </a>
                         </h5>
-                        <p class="card-text text-muted small">İş sözleşmesinin feshi, haklı fesih nedenleri ve kıdem tazminatına hak kazanma koşulları.</p>
+                        <p class="card-text text-muted small mt-2">İş sözleşmesinin feshi ve kıdem tazminatına hak kazanma koşulları.</p>
+                        
                         <div class="mt-auto pt-3 border-top d-flex align-items-center">
-                            <img src="png/avzehra.jpeg" width="40" height="40" class="rounded-circle me-2">
+                            <img src="png/av2.jpeg" alt="Av. Zehra Begüm Yıldız" class="rounded-circle me-2" style="width: 40px; height: 40px; object-fit: cover;">
                             <small class="text-muted">Av. Zehra Begüm Yıldız • 05.01.2026</small>
                         </div>
                     </div>
@@ -108,18 +128,19 @@
             </div>
 
             <div class="col-lg-4 col-md-6">
-                <div class="card h-100 shadow-sm border-0">
+                <div class="card h-100">
                     <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=2032&auto=format&fit=crop" class="card-img-top" alt="Arabuluculuk">
                     <div class="card-body d-flex flex-column">
-                        <p class="card-category text-warning fw-bold mb-2">Arabuluculuk</p>
+                        <p class="card-category mb-2">Arabuluculuk</p>
                         <h5 class="card-title">
-                            <a href="blog-post-4.html" class="stretched-link text-decoration-none text-dark fw-bold">
+                            <a href="blog-post-4.html" class="stretched-link text-decoration-none">
                                 Hukuk Uyuşmazlıklarında Zorunlu Arabuluculuk Süreci
                             </a>
                         </h5>
-                        <p class="card-text text-muted small">İş ve ticaret hukuku davalarında dava şartı olan arabuluculuk görüşmelerinin yönetimi ve önemi.</p>
+                        <p class="card-text text-muted small mt-2">Dava şartı arabuluculuk ve ticari davalarda sürecin yönetimi.</p>
+                        
                         <div class="mt-auto pt-3 border-top d-flex align-items-center">
-                            <img src="png/avzehra.jpeg" width="40" height="40" class="rounded-circle me-2">
+                            <img src="png/av2.jpeg" alt="Av. Zehra Begüm Yıldız" class="rounded-circle me-2" style="width: 40px; height: 40px; object-fit: cover;">
                             <small class="text-muted">Av. Zehra Begüm Yıldız • 01.01.2026</small>
                         </div>
                     </div>
@@ -135,12 +156,12 @@
                 <div class="row g-4"> 
                     <div class="col-md-3 d-flex justify-content-center justify-content-md-start mb-4">
                         <a href="index.html">
-                            <img src="https://static.vecteezy.com/system/resources/previews/011/516/244/non_2x/law-balance-and-attorney-monogram-logo-design-law-firm-and-office-logo-design-free-vector.jpg" alt="Logo" class="img-fluid" style="max-width: 140px; border-radius: 10px;">
+                            <img src="https://static.vecteezy.com/system/resources/previews/011/516/244/non_2x/law-balance-and-attorney-monogram-logo-design-law-firm-and-office-logo-design-free-vector.jpg" alt="Logo" class="img-fluid" style="max-width: 150px; border-radius: 10px; background:white; padding:5px;">
                         </a>
                     </div>
                     <div class="col-md-3 mb-4">
                         <div class="footer-links-container">
-                            <h4 class="footer-title">Faydalı Linkler</h4>
+                            <h4 class="footer-title">Hızlı Erişim</h4>
                             <ul class="footer-link-list">
                                 <li><a href="https://www.resmigazete.gov.tr/" target="_blank">Resmi Gazete</a></li>
                                 <li><a href="https://www.adalet.gov.tr/" target="_blank">T.C. Adalet Bakanlığı</a></li>
@@ -150,29 +171,31 @@
                     </div>
                     <div class="col-md-3 mb-4">
                         <div class="footer-contact-container">
-                            <h4 class="footer-title">İletişim</h4>
+                            <h4 class="footer-title">İletişim Bilgileri</h4>
                             <div class="contact-row">
-                                <i class="bi bi-envelope-fill contact-icon"></i>
+                                <div class="contact-icon"><i class="bi bi-envelope-fill"></i></div>
                                 <a href="mailto:av.zehrabegumyildiz@gmail.com">av.zehrabegumyildiz@gmail.com</a>
                             </div>
                             <div class="contact-row">
-                                <i class="bi bi-telephone-fill contact-icon"></i>
+                                <div class="contact-icon"><i class="bi bi-telephone-fill"></i></div>
                                 <a href="tel:05396605046">0539 660 50 46</a>
                             </div>
                             <div class="contact-row">
-                                <i class="bi bi-geo-alt-fill contact-icon"></i>
+                                <div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
                                 <span>Fatih / İSTANBUL</span>
                             </div>
                         </div>
                     </div>
                     <div class="col-md-3 mb-4">
                         <div class="footer-social-container">
-                            <h4 class="footer-title">Takip Edin</h4>
+                            <h4 class="footer-title">Sosyal Medya</h4>
                             <div class="social-icons-grid">
-                                <a href="#" class="social-btn instagram"><img src="img/instagram.png" alt="Ins"></a>
-                               <a href="https://www.linkedin.com/in/zehra-beg%C3%BCm-y%C4%B1ld%C4%B1z-49a2592a6/" target="_blank" class="social-btn linkedin">
-    <img src="img/linkedin.png" alt="In">
-</a>
+                                <a href="https://www.linkedin.com/in/zehra-beg%C3%BCm-y%C4%B1ld%C4%B1z-49a2592a6/" target="_blank" class="social-btn linkedin">
+                                    <img src="img/linkedin.png" alt="LinkedIn">
+                                </a>
+                                <a href="#" class="social-btn instagram">
+                                    <img src="img/instagram.png" alt="Instagram">
+                                </a>
                             </div>
                         </div>
                     </div>
@@ -182,11 +205,11 @@
                 <p>&copy; 2026 Tüm Haklar Saklıdır Av. Zehra Begüm YILDIZ</p>
             </div>
             <div class="backtotop">
-                 <button id="toTopBtn">Başa Dön</button>
+                 <button id="toTopBtn"><i class="bi bi-arrow-up"></i></button>
             </div>
         </footer>
     </div>
-
+    
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="index.js"></script>
 </body>

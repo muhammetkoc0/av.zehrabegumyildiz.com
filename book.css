@@ -1,202 +1,149 @@
+/* =========================================
+   HUKUK BLOGU (MAKALELER) STİLLERİ
+   Dosya: book.css
+   ========================================= */
+
 /* --- GENEL AYARLAR --- */
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f8f9fa;
+    font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f8f9fa; /* Çok hafif gri arka plan */
+    color: #333;
     margin: 0;
     padding: 0;
+    overflow-x: hidden;
 }
 
-/* --- NAVBAR STİLLERİ --- */
-.upper-section {
-    background-color: rgb(119, 102, 102);
-    color: white;
-    padding: 10px 0;
-    font-size: 14px;
+/* Not: Navbar ve Footer stilleri index.css üzerinden gelmektedir.
+   Burada sadece sayfaya özel başlık ve kart yapılarını özelleştiriyoruz. */
+
+/* --- SAYFA BAŞLIĞI (HEADER) --- */
+.page-header-blog {
+    background-color: #ffffff;
+    padding: 60px 0 40px;
+    border-bottom: 1px solid #e9ecef;
+    margin-bottom: 50px;
+    text-align: center;
 }
 
-.custom-navbar {
-    background: linear-gradient(90deg, #3ebf27, #077b32, #2a851a, #3ebf27);
-    background-size: 300% 100%;
-    animation: navbarBackgroundMove 6s infinite linear;
+.page-title {
+    color: #800020; /* Ana Bordo Rengi */
+    font-weight: 700;
+    margin-bottom: 15px;
+    font-size: 2.5rem;
+    letter-spacing: -0.5px;
 }
 
-@keyframes navbarBackgroundMove {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 200% 50%; }
+.page-header-blog p {
+    font-size: 1.1rem;
+    color: #6c757d;
+    max-width: 600px;
+    margin: 0 auto;
 }
 
-/* --- KART (CARD) STİLLERİ --- */
+/* --- BLOG KARTLARI (CARD STYLE) --- */
 .card {
     border: none;
-    border-radius: 10px;
-    background-color: #fff;
-    /* Gölge Efekti */
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-    transition: all 0.3s ease-in-out;
-    height: 100%; /* Kartları eşit boyda tutar */
+    border-radius: 12px; /* Köşeleri yumuşat */
+    background-color: #ffffff;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05); /* Hafif gölge */
+    overflow: hidden; /* Resim büyürse taşmasın */
+    height: 100%;
+    display: flex;
+    flex-direction: column;
 }
 
-/* Kartın üzerine gelince (Hover) */
+/* Kartın Üzerine Gelince (Hover) */
 .card:hover {
-    z-index: 10;
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transform: translateY(-8px); /* Yukarı kalkar */
+    box-shadow: 0 20px 40px rgba(128, 0, 32, 0.15); /* Bordo tonlu derin gölge */
+    border-bottom: 5px solid #800020; /* Altına bordo çizgi çeker */
 }
 
-/* Kart içindeki ana resim ayarı */
+/* Kart Resmi */
 .card-img-top {
-    border-top-left-radius: 10px;
-    border-top-right-radius: 10px;
-    height: 200px;
+    height: 220px;
     object-fit: cover;
+    transition: transform 0.6s ease;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+/* Hover'da Resim Zoom Efekti */
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+/* Kart İçeriği */
+.card-body {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Kategori Etiketi */
+.card-category {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+    color: #800020; /* Bordo */
+}
+
+/* Kart Başlığı */
+.card-title {
+    margin-bottom: 15px;
 }
 
 .card-title a {
-    color: #333;
-    font-weight: bold;
+    color: #2c3e50; /* Koyu Gri/Lacivert */
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    line-height: 1.4;
+    font-size: 1.25rem;
 }
 
 .card-title a:hover {
-    color: green;
+    color: #800020; /* Hover'da Bordo */
 }
 
-/* --- PAGINATION (SAYFALAMA) --- */
-.b, .c {
-    width: 40px;
-    height: 40px;
+/* Açıklama Metni */
+.card-text {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Yazar ve Tarih Kısmı (Footer) */
+.card-footer-custom {
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid #f0f0f0;
     display: flex;
     align-items: center;
-    justify-content: center;
-    border-radius: 5px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: all 0.3s ease;
+    font-size: 0.85rem;
+    color: #888;
 }
 
-/* Aktif olmayan sayfalar */
-.b {
-    background-color: #fff;
-    color: #333;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+.card-footer-custom i {
+    font-size: 1.2rem;
+    margin-right: 8px;
+    color: #ccc;
 }
 
-.b:hover {
-    background-color: rgb(38, 77, 38);
-    color: white;
-}
-
-/* Aktif olan sayfa */
-.c {
-    background-color: rgb(38, 77, 38);
-    color: white;
-}
-
-/* --- FOOTER CSS --- */
-.footer {
-    background: linear-gradient(90deg, #3ebf27, #077b32, #2a851a, #3ebf27);
-    background-size: 300% 100%;
-    animation: footerBackgroundMove 6s infinite linear;
-    padding-top: 40px;
-    color: white;
-}
-
-@keyframes footerBackgroundMove {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 200% 50%; }
-}
-
-.footer-title {
-    color: white;
-    font-weight: bold;
-    border-bottom: 2px solid rgba(255,255,255,0.3);
-    padding-bottom: 5px;
-    margin-bottom: 15px;
-    display: inline-block;
-}
-
-.footer-links-container, .footer-contact-container, .footer-social-container {
-    text-align: left;
-}
-
-.footer-link-list {
-    list-style: none;
-    padding: 0;
-}
-
-.footer-link-list li a {
-    color: #f1f1f1;
-    text-decoration: none;
-    display: block;
-    margin-bottom: 8px;
-}
-
-.footer-link-list li a:hover {
-    color: #ffaa00;
-}
-
-.contact-row {
-    display: flex;
-    align-items: center;
-    margin-bottom: 10px;
-    color: #f1f1f1;
-}
-
-.contact-row a {
-    color: #f1f1f1;
-    text-decoration: none;
-}
-
-.contact-icon {
-    color: #ffaa00;
-    margin-right: 10px;
-}
-
-.social-icons-grid {
-    display: flex;
-    gap: 15px;
-}
-
-.social-btn img {
-    width: 35px;
-    transition: transform 0.3s;
-}
-
-.social-btn img:hover {
-    transform: scale(1.2);
-}
-
-.copyright-section {
-    background-color: rgba(0, 0, 0, 0.2);
-    text-align: center;
-    padding: 15px 0;
-    margin-top: 20px;
-}
-
-.copyright-section p {
-    margin: 0;
-    font-size: 14px;
-}
-
-/* Mobil Uyum Düzeltmeleri */
+/* --- MOBİL UYUMLULUK --- */
 @media (max-width: 768px) {
-    .upper-section .container {
-        flex-direction: column;
-        text-align: center;
+    .page-title {
+        font-size: 2rem;
     }
-
-    .footer-links-container, 
-    .footer-contact-container, 
-    .footer-social-container {
-        text-align: center;
-        margin-bottom: 30px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
+    
+    .card-img-top {
+        height: 200px;
     }
-
-    .social-icons-grid {
-        justify-content: center;
+    
+    .page-header-blog {
+        padding: 40px 0 20px;
     }
 }
