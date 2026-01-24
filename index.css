@@ -349,3 +349,51 @@ a {
         flex-direction: column;
     }
 }
+/* =========================================
+   MOBİL İÇİN AYRIK MENÜ (SPLIT DROPDOWN) DÜZELTMESİ
+   ========================================= */
+
+/* Dropdown toggle (ok işareti) ayarları */
+.dropdown-toggle-split {
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+/* Ok işaretine basınca rengi değişsin */
+.dropdown-toggle-split:hover, 
+.dropdown-toggle-split[aria-expanded="true"] {
+    color: #800020 !important;
+    opacity: 1;
+}
+
+/* Flex yapısı sayesinde mobilde yazı ve ok yanyana durur */
+.nav-item .d-flex {
+    flex-wrap: nowrap; /* Asla alt satıra geçmesin */
+}
+
+/* Masaüstünde (Geniş Ekran) Hover Mantığını Korumak İçin */
+@media (min-width: 992px) {
+    /* Masaüstünde 'Ok' işaretini biraz gizleyip sadece hover ile gösterebiliriz veya sabit tutabiliriz. 
+       Şimdilik sabit tutuyoruz ki kullanıcı tıklayabileceğini anlasın. */
+    
+    /* Dropdown menüsünün konumunu düzeltelim */
+    .dropdown:hover .dropdown-menu {
+        display: block;
+        margin-top: 0;
+    }
+}
+
+/* Mobilde menü açıldığında hizalama */
+@media (max-width: 991px) {
+    .dropdown-menu {
+        border: none;
+        box-shadow: none;
+        background-color: #f9f9f9; /* Mobilde alt menü hafif gri olsun ki ayrışsın */
+        padding-left: 20px; /* İçeriden başlasın */
+    }
+    
+    .dropdown-toggle-split {
+        padding: 10px 15px !important; /* Mobilde parmakla basmak için alanı büyüt */
+        border-left: 1px solid #eee; /* Yazı ile ok arasına ince çizgi */
+    }
+}
